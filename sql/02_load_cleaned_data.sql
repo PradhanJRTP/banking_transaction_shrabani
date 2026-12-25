@@ -1,0 +1,5 @@
+-- After running src/etl.py, import data/cleaned_transactions.csv
+-- into the transactions table using your SQLite client.
+-- Example with SQLite CLI:
+-- .mode csv
+-- .import data/cleaned_transactions.csv transactions
